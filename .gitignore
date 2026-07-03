@@ -1,0 +1,10 @@
+﻿# Dependencies
+backend/node_modules/
+
+# Configuration and Environment Secrets
+backend/.env
+backend/*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
